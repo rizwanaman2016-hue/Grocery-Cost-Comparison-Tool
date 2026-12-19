@@ -1,0 +1,12 @@
+print("By Rizwan")
+print("="*30)
+print("GROCERY COST COMPARISON TOOL")
+print("="*30)
+number_of_baskets = int(input("number_of_baskets?"))
+family_members = int(input("family_members?"))
+rice_price = int(input("price of rice?"))
+milk_price = int(input("price of milk?"))
+fruit_price = int(input("price of fruit?"))
+cost_per_person = (rice_price + milk_price + fruit_price) * number_of_baskets / family_members
+print("cost_per_person =",cost_per_person)
+input()
